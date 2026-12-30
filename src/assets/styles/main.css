@@ -1,0 +1,42 @@
+/* ==========================================================================
+   Suugaku Saikou (数学最高 - 九年生) — Stylesheet Utama
+   Selaras dengan tema Navy & font Inter / Noto Sans JP dari suugakusaikou.html
+   ========================================================================== */
+
+:root {
+  --color-navy-50: #F0F4F8;
+  --color-navy-100: #D9E2EC;
+  --color-navy-200: #BCCCDC;
+  --color-navy-300: #9FB3C8;
+  --color-navy-400: #829AB1;
+  --color-navy-500: #627D98;
+  --color-navy-600: #486581;
+  --color-navy-700: #243B53;
+  --color-navy-800: #13315C;
+  --color-navy-900: #0F2C59;
+  --color-navy-950: #091B3A;
+
+  --color-slate-50: #F8FAFC;
+  --color-slate-800: #1E293B;
+
+  --font-sans: 'Inter', sans-serif;
+  --font-jp: 'Noto Sans JP', sans-serif;
+}
+
+body {
+  background-color: var(--color-slate-50);
+  color: var(--color-slate-800);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-navy-900);
+  color: #FFFFFF;
+}
+
+.font-jp {
+  font-family: var(--font-jp);
+}
+
